@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MediCare+ Hospital Management System</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>"/>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <a class="nav-logo" href="#" onclick="navigate('home')">
+    <div class="logo-icon">🏥</div>
+    <div class="logo-text">
+      MediCare<span style="color:var(--accent)">+</span>
+      <span class="logo-sub">Hospital & Research Center</span>
+    </div>
+  </a>
+  <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+  <ul class="nav-links">
+    <li><a href="#" data-page="home" onclick="navigate('home')">🏠 Home</a></li>
+    <li><a href="#" data-page="register" onclick="navigate('register')">📋 Register</a></li>
+    <li><a href="#" data-page="schedule" onclick="navigate('schedule')">📅 Schedule</a></li>
+    <li><a href="#" data-page="appointment" onclick="navigate('appointment')">🩺 Appointment</a></li>
+    <li><a href="#" data-page="services" onclick="navigate('services')">🏨 Services</a></li>
+    <li><a href="#" data-page="doctors" onclick="navigate('doctors')">👨‍⚕️ Doctors</a></li>
+    <li><a href="#" data-page="contact" onclick="navigate('contact')">📞 Contact</a></li>
+    <li><a href="#" data-page="inventory" onclick="navigate('inventory')">💊 Inventory</a></li>
+    <li><a href="#" data-page="login" onclick="navigate('login')">🔐 Staff Login</a></li>
+    <li><a href="#" data-page="feedback" onclick="navigate('feedback')">⭐ Feedback</a></li>
+  </ul>
+</nav>
+
+<div class="page-content">
+
+<!-- ================================================ -->
+<!-- PAGE 1: HOMEPAGE -->
+<!-- ================================================ -->
+<div id="page-home" class="page">
+  <div class="hero">
+    <div class="hero-content">
+      <div style="display:inline-block;background:rgba(255,255,255,0.15);padding:6px 16px;border-radius:50px;font-size:0.85rem;margin-bottom:1rem;">🏆 Rated #1 Hospital in the Region</div>
+      <h1>Your Health Is Our<br/>Top Priority</h1>
+      <p>World-class medical care with compassion, innovation, and excellence. Trusted by over 50,000 patients annually.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn btn-primary" onclick="navigate('appointment')">📅 Book Appointment</a>
+        <a href="#" class="btn btn-outline" onclick="navigate('services')">🏥 Our Services</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-bar">
+    <div class="stat"><div class="stat-num">50K+</div><div class="stat-label">Patients Annually</div></div>
+    <div class="stat"><div class="stat-num">200+</div><div class="stat-label">Expert Doctors</div></div>
+    <div class="stat"><div class="stat-num">48</div><div class="stat-label">Specializations</div></div>
+    <div class="stat"><div class="stat-num">24/7</div><div class="stat-label">Emergency Care</div></div>
+    <div class="stat"><div class="stat-num">98%</div><div class="stat-label">Patient Satisfaction</div></div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Why Choose MediCare+?</div>
+    <div class="divider"></div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🚑</div>
+        <h3>24/7 Emergency</h3>
+        <p>Round-the-clock emergency services with rapid response teams always ready.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔬</div>
+        <h3>Advanced Labs</h3>
+        <p>State-of-the-art diagnostic laboratories with rapid result turnaround.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">❤️</div>
+        <h3>Cardiology</h3>
+        <p>Comprehensive heart care from prevention to complex cardiac surgery.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🧠</div>
+        <h3>Neurology</h3>
+        <p>Expert neurological care for brain, spine, and nervous system conditions.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">👶</div>
+        <h3>Pediatrics</h3>
+        <p>Dedicated child-friendly care for infants, children, and adolescents.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🦷</div>
+        <h3>Dental Care</h3>
+        <p>Complete dental health solutions with the latest dental technology.</p>
+      </div>
+    </div>
+  </div>
+
+  <div style="background: linear-gradient(135deg, #eaf6fb, #f4f7fb); padding: 4rem 2rem; text-align:center;">
+    <div style="max-width: 600px; margin: 0 auto;">
+      <div class="section-title" style="color:var(--primary);">Need a Consultation?</div>
+      <div class="divider" style="margin:0.75rem auto 1.5rem;"></div>
+      <p style="color:var(--text-muted); margin-bottom:1.5rem;">Register as a new patient or book an appointment with our specialists today.</p>
+      <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+        <a href="#" class="btn btn-primary" onclick="navigate('register')">📋 New Patient Registration</a>
+        <a href="#" class="btn btn-blue" onclick="navigate('doctors')">👨‍⚕️ Find a Doctor</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>🏥 MediCare+ Hospital & Research Center | Kanchipuram, Tamil Nadu</p>
+    <p style="margin-top:8px;">📞 +91 44 2345 6789 | ✉️ <a href="#">info@medicare-hospital.in</a></p>
+    <p style="margin-top:12px; font-size:0.8rem;">© 2025 MediCare+ Hospital. All rights reserved.</p>
+  </footer>
+</div>
+
+<!-- ================================================ -->
+<!-- PAGE 2: PATIENT REGISTRATION -->
+<!-- ================================================ -->
+<div id="page-register" class="page">
+  <div class="page-header">
+    <h1>📋 Patient Registration</h1>
+    <p>Please fill in all details accurately to complete your registration</p>
+  </div>
+  <div class="section">
+    <div class="form-wrapper">
+      <div class="form-title">New Patient Registration Form</div>
+      <p style="color:var(--text-muted); font-size:0.88rem; margin-bottom:1.5rem;">Fields marked with <span style="color:var(--danger)">*</span> are required.</p>
+      <form onsubmit="validateRegistration(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name <span>*</span></label>
+            <input id="reg-name" class="form-control" placeholder="Enter full name" type="text"/>
+            <div class="error-msg" id="reg-name-err"></div>
+          </div>
+          <div class="form-group">
+            <label>Age <span>*</span></label>
+            <input id="reg-age" class="form-control" placeholder="Age in years" type="number" min="1" max="120"/>
+            <div class="error-msg" id="reg-age-err"></div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Gender <span>*</span></label>
+            <select id="reg-gender" class="form-control">
+              <option value="">Select Gender</option>
+              <option>Male</option><option>Female</option><option>Other</option>
+            </select>
+            <div class="error-msg" id="reg-gender-err"></div>
+          </div>
+          <div class="form-group">
+            <label>Date of Birth <span>*</span></label>
+            <input id="reg-dob" class="form-control" type="date"/>
+            <div class="error-msg" id="reg-dob-err"></div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Contact Number <span>*</span></label>
+            <input id="reg-contact" class="form-control" placeholder="10-digit mobile number" type="tel" maxlength="10"/>
+            <div class="error-msg" id="reg-contact-err"></div>
+          </div>
+          <div class="form-group">
+            <label>Email Address <span>*</span></label>
+            <input id="reg-email" class="form-control" placeholder="example@email.com" type="email"/>
+            <div class="error-msg" id="reg-email-err"></div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Blood Group</label>
+          <select class="form-control">
+            <option value="">Select Blood Group</option>
+            <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+            <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Address <span>*</span></label>
+          <textarea id="reg-address" class="form-control" rows="3" placeholder="Street, City, State, PIN"></textarea>
+          <div class="error-msg" id="reg-address-err"></div>
+        </div>
+        <div class="form-group">
+          <label>Emergency Contact</label>
+          <input class="form-control" placeholder="Emergency contact name and number" type="text"/>
+        </div>
+        <div class="form-group">
+          <label>Medical History / Allergies</label>
+          <textarea class="form-control" rows="2" placeholder="Any known medical conditions or allergies (optional)"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; border-radius:10px; justify-content:center; font-size:1rem;">✅ Register Patient</button>
+        <div class="success-msg" id="reg-success">🎉 Patient registered successfully! Your Patient ID has been generated and sent to your email.</div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================ -->
+<!-- PAGE 3: DOCTOR'S SCHEDULE -->
+<!-- ================================================ -->
+<div id="page-schedule" class="page">
+  <div class="page-header">
+    <h1>📅 Doctor's Schedule</h1>
+    <p>View availability of our specialists across all departments</p>
+  </div>
+  <div class="section">
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Doctor</th>
+            <th>Specialization</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+            <th>Saturday</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Dr. Arjun Mehta</strong></td>
+            <td>Cardiology</td>
+            <td><span class="badge badge-available">9AM–1PM</span></td>
+            <td><span class="badge badge-busy">Busy</span></td>
+            <td><span class="badge badge-available">9AM–1PM</span></td>
+            <td><span class="badge badge-available">2PM–6PM</span></td>
+            <td><span class="badge badge-available">9AM–1PM</span></td>
+            <td><span class="badge badge-unavailable">Off</span></td>
+          </tr>
+          <tr>
+            <td><strong>Dr. Priya Sundaram</strong></td>
+            <td>Neurology</td>
+            <td><span class="badge badge-available">10AM–2PM</span></td>
+            <td><span class="badge badge-available">10AM–2PM</span></td>
+            <td><span class="badge badge-busy">Busy</span></td>
+            <td><span class="badge badge-available">10AM–2PM</span></td>
+            <td><span class="badge badge-unavailable">Off</span></td>
+            <td><span class="badge badge-available">9AM–12PM</span></td>
+          </tr>
+          <tr>
+            <td><strong>Dr. Ravi Kumar</strong></td>
+            <td>Orthopedics</td>
+            <td><span class="badge badge-available">8AM–12PM</span></td>
+            <td><span class="badge badge-available">8AM–12PM</span></td>
+            <td><span class="badge badge-available">8AM–12PM</span></td>
+            <td><span class="badge badge-busy">Busy</span></td>
+            <td><span class="badge badge-available">8AM–12PM</span></td>
+            <td><span class="badge badge-unavailable">Off</span></td>
+          </tr>
+          <tr>
+            <td><strong>Dr. Kavitha Rao</strong></td>
+            <td>Pediatrics</td>
+            <td><span class="badge badge-available">9AM–5PM</span></td>
+            <td><span class="badge badge-available">9AM–5PM</span></td>
+            <td><span class="badge badge-available">9AM–5PM</span></td>
+            <td><span class="badge badge-available">9AM–5PM</span></td>
+            <td><span class="badge badge-available">9AM–5PM</span></td>
+            <td><span class="badge badge-busy">Half Day</span></td>
+          </tr>
+          <tr>
+            <td><strong>Dr. Sanjay Patel</strong></td>
+            <td>Dermatology</td>
+            <td><span class="badge badge-unavailable">Off</span></td>
+            <td><span class="badge badge-available">11AM–3PM</span></td>
+            <td><span class="badge badge-available">11AM–3PM</span></td>
+            <td><span class="badge badge-available">11AM–3PM</span></td>
+            <td><span class="badge badge-busy">Busy</span></td>
+            <td><span class="badge badge-available">10AM–1PM</span></td>
+          </tr>
+          <tr>
+            <td><strong>Dr. Meena Krishnan</strong></td>
+            <td>Oncology</td>
+            <td><span class="badge badge-available">8AM–2PM</span></td>
+            <td><span class="badge badge-busy">Busy</span></td>
+            <td><span class="badge badge-available">8AM–2PM</span></td>
+            <td><span class="badge badge-available">8AM–2PM</span></td>
+            <td><span class="badge badge-available">8AM–2PM</span></td>
+            <td><span class="badge badge-unavailable">Off</span></td>
+          </tr>
+          <tr>
+            <td><strong>Dr. Anand Venkat</strong></td>
+            <td>Psychiatry</td>
+            <td><span class="badge badge-available">3PM–7PM</span></td>
+            <td><span class="badge badge-available">3PM–7PM</span></td>
+            <td><span class="badge badge-unavailable">Off</span></td>
+            <td><span class="badge badge-available">3PM–7PM</span></td>
+            <td><span class="badge badge-available">3PM–7PM</span></td>
+            <td><span class="badge badge-busy">Busy</span></td>
+          </tr>
+          <tr>
+            <td><strong>Dr. Lakshmi Devi</strong></td>
+            <td>Gynecology</td>
+            <td><span class="badge badge-available">9AM–1PM</span></td>
+            <td><span class="badge badge-available">9AM–1PM</span></td>
+            <td><span class="badge badge-available">9AM–1PM</span></td>
+            <td><span class="badge badge-busy">Busy</span></td>
+            <td><span class="badge badge-available">9AM–1PM</span></td>
+            <td><span class="badge badge-available">9AM–12PM</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="display:flex;gap:1rem;margin-top:1.5rem;flex-wrap:wrap;align-items:center;">
+      <span class="badge badge-available" style="font-size:0.85rem;">● Available</span>
+      <span class="badge badge-busy" style="font-size:0.85rem;">● Busy / On Call</span>
+      <span class="badge badge-unavailable" style="font-size:0.85rem;">● Not Available</span>
+      <span style="margin-left:auto;color:var(--text-muted);font-size:0.85rem;">Last updated: Today, 8:00 AM</span>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================ -->
+<!-- PAGE 4: APPOINTMENT BOOKING -->
+<!-- ================================================ -->
+<div id="page-appointment" class="page">
+  <div class="page-header">
+    <h1>🩺 Book an Appointment</h1>
+    <p>Schedule your visit with our specialists at your convenience</p>
+  </div>
+  <div class="section">
+    <div class="form-wrapper">
+      <div class="form-title">Appointment Request Form</div>
+      <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.5rem;">All fields marked <span style="color:var(--danger)">*</span> are required.</p>
+      <form onsubmit="validateAppointment(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Patient Name <span>*</span></label>
+            <input id="appt-name" class="form-control" placeholder="Full name" type="text"/>
+            <div class="error-msg" id="appt-name-err"></div>
+          </div>
+          <div class="form-group">
+            <label>Contact Number <span>*</span></label>
+            <input id="appt-contact" class="form-control" placeholder="10-digit number" type="tel" maxlength="10"/>
+            <div class="error-msg" id="appt-contact-err"></div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Select Doctor <span>*</span></label>
+          <select id="appt-doctor" class="form-control">
+            <option value="">-- Choose a Doctor --</option>
+            <option>Dr. Arjun Mehta – Cardiology</option>
+            <option>Dr. Priya Sundaram – Neurology</option>
+            <option>Dr. Ravi Kumar – Orthopedics</option>
+            <option>Dr. Kavitha Rao – Pediatrics</option>
+            <option>Dr. Sanjay Patel – Dermatology</option>
+            <option>Dr. Meena Krishnan – Oncology</option>
+            <option>Dr. Anand Venkat – Psychiatry</option>
+            <option>Dr. Lakshmi Devi – Gynecology</option>
+          </select>
+          <div class="error-msg" id="appt-doctor-err"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Preferred Date <span>*</span></label>
+            <input id="appt-date" class="form-control" type="date"/>
+            <div class="error-msg" id="appt-date-err"></div>
+          </div>
+          <div class="form-group">
+            <label>Visit Type</label>
+            <select class="form-control">
+              <option>First Visit</option>
+              <option>Follow-up</option>
+              <option>Emergency Consultation</option>
+              <option>Teleconsultation</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Select Time Slot <span>*</span></label>
+          <div class="time-slots">
+            <div class="time-slot" data-time="09:00">9:00 AM</div>
+            <div class="time-slot" data-time="09:30">9:30 AM</div>
+            <div class="time-slot" data-time="10:00">10:00 AM</div>
+            <div class="time-slot" data-time="10:30">10:30 AM</div>
+            <div class="time-slot" data-time="11:00">11:00 AM</div>
+            <div class="time-slot" data-time="11:30">11:30 AM</div>
+            <div class="time-slot" data-time="14:00">2:00 PM</div>
+            <div class="time-slot" data-time="14:30">2:30 PM</div>
+            <div class="time-slot" data-time="15:00">3:00 PM</div>
+            <div class="time-slot" data-time="15:30">3:30 PM</div>
+            <div class="time-slot" data-time="16:00">4:00 PM</div>
+            <div class="time-slot" data-time="16:30">4:30 PM</div>
+          </div>
+          <input type="hidden" id="appt-time-hidden"/>
+          <div class="error-msg" id="appt-time-err">Please select a time slot.</div>
+        </div>
+        <div class="form-group">
+          <label>Reason for Visit <span>*</span></label>
+          <textarea id="appt-reason" class="form-control" rows="3" placeholder="Briefly describe your symptoms or reason for consultation"></textarea>
+          <div class="error-msg" id="appt-reason-err"></div>
+        </div>
+        <div class="form-group">
+          <label>Insurance Provider (Optional)</label>
+          <input class="form-control" placeholder="Enter insurance provider name" type="text"/>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;border-radius:10px;justify-content:center;font-size:1rem;">📅 Confirm Appointment</button>
+        <div class="success-msg" id="appt-success">✅ Appointment booked successfully! A confirmation will be sent to your mobile number within 5 minutes.</div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================ -->
+<!-- PAGE 5: HOSPITAL SERVICES -->
+<!-- ================================================ -->
+<div id="page-services" class="page">
+  <div class="page-header">
+    <h1>🏨 Our Hospital Services</h1>
+    <p>Comprehensive healthcare across 48+ specializations</p>
+  </div>
+  <div class="section">
+    <div class="section-title">Departments & Specializations</div>
+    <div class="divider"></div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">❤️</div>
+        <h3>Cardiology</h3>
+        <p>Heart disease diagnosis, interventional cardiology, cardiac surgery, and rehabilitation programs.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🧠</div>
+        <h3>Neurology & Neurosurgery</h3>
+        <p>Brain tumors, epilepsy, stroke, Parkinson's disease, and complex spine surgeries.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🦴</div>
+        <h3>Orthopedics</h3>
+        <p>Joint replacement, sports medicine, fracture care, and minimally invasive procedures.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">👶</div>
+        <h3>Pediatrics & Neonatology</h3>
+        <p>Child health, immunization, newborn care, and pediatric critical care units.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎗️</div>
+        <h3>Oncology</h3>
+        <p>Cancer diagnosis, chemotherapy, radiation therapy, and palliative care services.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">👁️</div>
+        <h3>Ophthalmology</h3>
+        <p>LASIK surgery, cataract removal, retinal disorders, and vision rehabilitation.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🦷</div>
+        <h3>Dental & Maxillofacial</h3>
+        <p>General dentistry, orthodontics, implants, and oral cancer treatment.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🫁</div>
+        <h3>Pulmonology</h3>
+        <p>Respiratory diseases, sleep disorders, asthma management, and lung surgery.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🧬</div>
+        <h3>Genetics & Genomics</h3>
+        <p>Genetic counseling, hereditary disease screening, and personalized medicine.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🩸</div>
+        <h3>Hematology</h3>
+        <p>Blood disorders, bone marrow transplant, and blood cancer treatment.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💊</div>
+        <h3>Pharmacy & Medication</h3>
+        <p>24/7 in-house pharmacy with homecare medication delivery services.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔬</div>
+        <h3>Diagnostics & Imaging</h3>
+        <p>MRI, CT scan, PET scan, X-ray, ultrasound, and advanced lab testing.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:3rem; background:linear-gradient(135deg,var(--primary),var(--accent));border-radius:var(--radius);padding:2.5rem;color:white;text-align:center;">
+      <h2 style="font-family:'Playfair Display',serif;margin-bottom:0.75rem;">🚑 24/7 Emergency Services</h2>
+      <p style="opacity:0.9;margin-bottom:1.5rem;">Our emergency department is staffed round the clock with trauma specialists, ICU support, and rapid response teams.</p>
+      <a href="tel:+914423456789" class="btn" style="background:white;color:var(--primary);">📞 Emergency: +91 44 2345 6789</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================ -->
+<!-- PAGE 6: FIND A DOCTOR (SEARCH) -->
+<!-- ================================================ -->
+<div id="page-doctors" class="page">
+  <div class="page-header">
+    <h1>👨‍⚕️ Find a Doctor</h1>
+    <p>Search by name or filter by specialization</p>
+  </div>
+  <div class="section">
+    <div style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-bottom:0.5rem;">
+      <div class="search-box" style="flex:1;min-width:220px;">
+        <span class="search-icon">🔍</span>
+        <input id="doc-search" type="text" placeholder="Search doctor by name or specialization..." oninput="filterDoctors()"/>
+      </div>
+      <select id="spec-filter" class="form-control" style="width:220px;" onchange="filterDoctors()">
+        <option value="">All Specializations</option>
+        <option value="cardiology">Cardiology</option>
+        <option value="neurology">Neurology</option>
+        <option value="orthopedics">Orthopedics</option>
+        <option value="pediatrics">Pediatrics</option>
+        <option value="dermatology">Dermatology</option>
+        <option value="oncology">Oncology</option>
+        <option value="psychiatry">Psychiatry</option>
+        <option value="gynecology">Gynecology</option>
+        <option value="ophthalmology">Ophthalmology</option>
+        <option value="dentistry">Dentistry</option>
+      </select>
+    </div>
+    <div id="doc-count" style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1rem;">10 doctor(s) found</div>
+    <div class="doctors-grid">
+      <div class="doctor-card" data-name="Dr. Arjun Mehta" data-spec="cardiology">
+        <div class="doc-header">
+          <div class="doc-avatar">👨‍⚕️</div>
+          <div class="doc-name">Dr. Arjun Mehta</div>
+          <div class="doc-spec">Cardiology</div>
+        </div>
+        <div class="doc-body">
+          <div class="doc-info">🎓 MBBS, MD (Cardiology), AIIMS Delhi</div>
+          <div class="doc-info">⏱ 18 years experience</div>
+          <div class="doc-info">🌟 Rating: 4.9/5</div>
+          <div class="doc-info">📅 Mon, Wed, Thu, Fri – 9AM to 1PM</div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;margin-top:8px;border-radius:8px;" onclick="navigate('appointment')">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-name="Dr. Priya Sundaram" data-spec="neurology">
+        <div class="doc-header">
+          <div class="doc-avatar">👩‍⚕️</div>
+          <div class="doc-name">Dr. Priya Sundaram</div>
+          <div class="doc-spec">Neurology</div>
+        </div>
+        <div class="doc-body">
+          <div class="doc-info">🎓 MBBS, DM (Neurology), CMC Vellore</div>
+          <div class="doc-info">⏱ 14 years experience</div>
+          <div class="doc-info">🌟 Rating: 4.8/5</div>
+          <div class="doc-info">📅 Mon, Tue, Thu – 10AM to 2PM</div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;margin-top:8px;border-radius:8px;" onclick="navigate('appointment')">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-name="Dr. Ravi Kumar" data-spec="orthopedics">
+        <div class="doc-header">
+          <div class="doc-avatar">👨‍⚕️</div>
+          <div class="doc-name">Dr. Ravi Kumar</div>
+          <div class="doc-spec">Orthopedics</div>
+        </div>
+        <div class="doc-body">
+          <div class="doc-info">🎓 MBBS, MS (Ortho), Madras Medical</div>
+          <div class="doc-info">⏱ 22 years experience</div>
+          <div class="doc-info">🌟 Rating: 4.7/5</div>
+          <div class="doc-info">📅 Mon–Wed, Fri – 8AM to 12PM</div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;margin-top:8px;border-radius:8px;" onclick="navigate('appointment')">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-name="Dr. Kavitha Rao" data-spec="pediatrics">
+        <div class="doc-header">
+          <div class="doc-avatar">👩‍⚕️</div>
+          <div class="doc-name">Dr. Kavitha Rao</div>
+          <div class="doc-spec">Pediatrics</div>
+        </div>
+        <div class="doc-body">
+          <div class="doc-info">🎓 MBBS, MD (Pediatrics), JIPMER</div>
+          <div class="doc-info">⏱ 11 years experience</div>
+          <div class="doc-info">🌟 Rating: 4.9/5</div>
+          <div class="doc-info">📅 Mon–Sat – 9AM to 5PM</div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;margin-top:8px;border-radius:8px;" onclick="navigate('appointment')">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-name="Dr. Sanjay Patel" data-spec="dermatology">
+        <div class="doc-header">
+          <div class="doc-avatar">👨‍⚕️</div>
+          <div class="doc-name">Dr. Sanjay Patel</div>
+          <div class="doc-spec">Dermatology</div>
+        </div>
+        <div class="doc-body">
+          <div class="doc-info">🎓 MBBS, MD (Dermatology), KEM Mumbai</div>
+          <div class="doc-info">⏱ 9 years experience</div>
+          <div class="doc-info">🌟 Rating: 4.6/5</div>
+          <div class="doc-info">📅 Tue–Thu, Sat – 11AM to 3PM</div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;margin-top:8px;border-radius:8px;" onclick="navigate('appointment')">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-name="Dr. Meena Krishnan" data-spec="oncology">
+        <div class="doc-header">
+          <div class="doc-avatar">👩‍⚕️</div>
+          <div class="doc-name">Dr. Meena Krishnan</div>
+          <div class="doc-spec">Oncology</div>
+        </div>
+        <div class="doc-body">
+          <div class="doc-info">🎓 MBBS, DM (Oncology), Tata Memorial</div>
+          <div class="doc-info">⏱ 17 years experience</div>
+          <div class="doc-info">🌟 Rating: 4.9/5</div>
+          <div class="doc-info">📅 Mon, Wed–Fri – 8AM to 2PM</div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;margin-top:8px;border-radius:8px;" onclick="navigate('appointment')">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-name="Dr. Anand Venkat" data-spec="psychiatry">
+        <div class="doc-header">
+          <div class="doc-avatar">👨‍⚕️</div>
+          <div class="doc-name">Dr. Anand Venkat</div>
+          <div class="doc-spec">Psychiatry</div>
+        </div>
+        <div class="doc-body">
+          <div class="doc-info">🎓 MBBS, MD (Psychiatry), NIMHANS</div>
+          <div class="doc-info">⏱ 13 years experience</div>
+          <div class="doc-info">🌟 Rating: 4.7/5</div>
+          <div class="doc-info">📅 Mon, Tue, Thu, Fri – 3PM to 7PM</div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;margin-top:8px;border-radius:8px;" onclick="navigate('appointment')">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-name="Dr. Lakshmi Devi" data-spec="gynecology">
+        <div class="doc-header">
+          <div class="doc-avatar">👩‍⚕️</div>
+          <div class="doc-name">Dr. Lakshmi Devi</div>
+          <div class="doc-spec">Gynecology</div>
+        </div>
+        <div class="doc-body">
+          <div class="doc-info">🎓 MBBS, MS (OBG), Stanley Medical</div>
+          <div class="doc-info">⏱ 20 years experience</div>
+          <div class="doc-info">🌟 Rating: 4.8/5</div>
+          <div class="doc-info">📅 Mon–Fri – 9AM to 1PM</div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;margin-top:8px;border-radius:8px;" onclick="navigate('appointment')">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-name="Dr. Ramesh Nair" data-spec="ophthalmology">
+        <div class="doc-header">
+          <div class="doc-avatar">👨‍⚕️</div>
+          <div class="doc-name">Dr. Ramesh Nair</div>
+          <div class="doc-spec">Ophthalmology</div>
+        </div>
+        <div class="doc-body">
+          <div class="doc-info">🎓 MBBS, MS (Ophthalmology), Aravind</div>
+          <div class="doc-info">⏱ 15 years experience</div>
+          <div class="doc-info">🌟 Rating: 4.8/5</div>
+          <div class="doc-info">📅 Mon, Tue, Thu, Sat – 10AM to 2PM</div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;margin-top:8px;border-radius:8px;" onclick="navigate('appointment')">Book Appointment</button>
+        </div>
+      </div>
+      <div class="doctor-card" data-name="Dr. Sunita Bhat" data-spec="dentistry">
+        <div class="doc-header">
+          <div class="doc-avatar">👩‍⚕️</div>
+          <div class="doc-name">Dr. Sunita Bhat</div>
+          <div class="doc-spec">Dentistry</div>
+        </div>
+        <div class="doc-body">
+          <div class="doc-info">🎓 BDS, MDS (Oral Surgery), Manipal</div>
+          <div class="doc-info">⏱ 8 years experience</div>
+          <div class="doc-info">🌟 Rating: 4.6/5</div>
+          <div class="doc-info">📅 Mon–Fri – 9AM to 4PM</div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;margin-top:8px;border-radius:8px;" onclick="navigate('appointment')">Book Appointment</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================ -->
+<!-- PAGE 7: CONTACT US -->
+<!-- ================================================ -->
+<div id="page-contact" class="page">
+  <div class="page-header">
+    <h1>📞 Contact Us</h1>
+    <p>We're here to help — reach out anytime</p>
+  </div>
+  <div class="section">
+    <div class="contact-grid">
+      <div>
+        <div class="section-title">Get In Touch</div>
+        <div class="divider"></div>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <p style="color:var(--text-muted);font-size:0.9rem;margin-top:4px;">123 Medical Avenue, Anna Nagar,<br/>Kanchipuram – 631502, Tamil Nadu, India</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Phone Numbers</strong>
+              <p style="color:var(--text-muted);font-size:0.9rem;margin-top:4px;">
+                Main: +91 44 2345 6789<br/>
+                Emergency: +91 44 2345 0000<br/>
+                Toll-Free: 1800-XXX-XXXX
+              </p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p style="color:var(--text-muted);font-size:0.9rem;margin-top:4px;">
+                General: info@medicare-hospital.in<br/>
+                Appointments: appointments@medicare-hospital.in
+              </p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Working Hours</strong>
+              <p style="color:var(--text-muted);font-size:0.9rem;margin-top:4px;">
+                OPD: Mon–Sat, 8AM – 8PM<br/>
+                Emergency: 24 × 7<br/>
+                Pharmacy: 24 × 7
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-wrapper" style="margin-top:2rem;padding:1.5rem;">
+          <div class="form-title" style="font-size:1.2rem;">Send a Message</div>
+          <form onsubmit="event.preventDefault(); alert('Message sent! We will respond within 24 hours.');" style="margin-top:1rem;">
+            <div class="form-group">
+              <label>Name</label>
+              <input class="form-control" placeholder="Your name" type="text"/>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input class="form-control" placeholder="your@email.com" type="email"/>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea class="form-control" rows="4" placeholder="How can we help you?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;border-radius:10px;justify-content:center;">📨 Send Message</button>
+          </form>
+        </div>
+      </div>
+      <div>
+        <div class="section-title">Our Location</div>
+        <div class="divider"></div>
+        <div class="map-embed">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.5!2d79.7!3d12.83!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52f7a5a5a5a5a5%3A0x0!2sKanchipuram%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1234567890"
+            width="100%" height="400"
+            style="border:0;display:block;"
+            allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div style="background:var(--card);border-radius:var(--radius);padding:1.5rem;margin-top:1.5rem;box-shadow:var(--shadow);">
+          <h3 style="margin-bottom:1rem;color:var(--primary);">Directions</h3>
+          <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:1rem;">
+            📍 We are located at Anna Nagar, Kanchipuram — easily accessible by bus, train, or cab.
+          </p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="https://maps.google.com/?q=Kanchipuram+Tamil+Nadu" target="_blank" class="btn btn-blue btn-sm">🗺 Open in Maps</a>
+            <a href="tel:+914423456789" class="btn btn-primary btn-sm">📞 Call for Directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================ -->
+<!-- PAGE 8: MEDICINE INVENTORY -->
+<!-- ================================================ -->
+<div id="page-inventory" class="page">
+  <div class="page-header">
+    <h1>💊 Medicine Inventory</h1>
+    <p>Click any column header to sort the table</p>
+  </div>
+  <div class="section">
+    <div style="display:flex;gap:1rem;margin-bottom:1.5rem;flex-wrap:wrap;align-items:center;">
+      <div class="search-box" style="flex:1;min-width:220px;">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Search medicine..." oninput="filterInventory(this.value)"/>
+      </div>
+      <select class="form-control" style="width:200px;" onchange="filterInventoryByStatus(this.value)">
+        <option value="">All Status</option>
+        <option value="ok">In Stock</option>
+        <option value="low">Low Stock</option>
+      </select>
+    </div>
+    <div class="table-wrapper">
+      <table id="medicine-table">
+        <thead>
+          <tr>
+            <th class="sortable" onclick="sortTable(0)">Medicine Name</th>
+            <th class="sortable" onclick="sortTable(1)">Category</th>
+            <th class="sortable" onclick="sortTable(2)">Stock (Units)</th>
+            <th class="sortable" onclick="sortTable(3)">Unit Price (₹)</th>
+            <th class="sortable" onclick="sortTable(4)">Expiry Date</th>
+            <th class="sortable" onclick="sortTable(5)">Manufacturer</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="medicine-tbody">
+          <tr>
+            <td><strong>Paracetamol 500mg</strong></td>
+            <td>Analgesic</td><td>1200</td><td>₹2.50</td>
+            <td>2026-08-31</td><td>Sun Pharma</td>
+            <td><span class="badge badge-ok">In Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Amoxicillin 250mg</strong></td>
+            <td>Antibiotic</td><td>45</td><td>₹18.00</td>
+            <td>2025-11-30</td><td>Cipla</td>
+            <td><span class="badge badge-low">Low Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Atorvastatin 10mg</strong></td>
+            <td>Statin</td><td>800</td><td>₹12.00</td>
+            <td>2026-03-15</td><td>Dr. Reddy's</td>
+            <td><span class="badge badge-ok">In Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Metformin 500mg</strong></td>
+            <td>Antidiabetic</td><td>950</td><td>₹5.00</td>
+            <td>2026-06-30</td><td>Lupin</td>
+            <td><span class="badge badge-ok">In Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Omeprazole 20mg</strong></td>
+            <td>PPI</td><td>30</td><td>₹8.00</td>
+            <td>2025-09-30</td><td>Zydus Cadila</td>
+            <td><span class="badge badge-low">Low Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Amlodipine 5mg</strong></td>
+            <td>Antihypertensive</td><td>600</td><td>₹9.50</td>
+            <td>2026-12-31</td><td>Pfizer</td>
+            <td><span class="badge badge-ok">In Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Aspirin 75mg</strong></td>
+            <td>Antiplatelet</td><td>1500</td><td>₹1.50</td>
+            <td>2027-01-31</td><td>Bayer</td>
+            <td><span class="badge badge-ok">In Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Cetirizine 10mg</strong></td>
+            <td>Antihistamine</td><td>20</td><td>₹4.00</td>
+            <td>2025-10-31</td><td>Abbott</td>
+            <td><span class="badge badge-low">Low Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Dolo 650mg</strong></td>
+            <td>Analgesic</td><td>2200</td><td>₹3.00</td>
+            <td>2026-05-15</td><td>Micro Labs</td>
+            <td><span class="badge badge-ok">In Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Pantoprazole 40mg</strong></td>
+            <td>PPI</td><td>400</td><td>₹14.00</td>
+            <td>2026-09-30</td><td>Alkem</td>
+            <td><span class="badge badge-ok">In Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Azithromycin 500mg</strong></td>
+            <td>Antibiotic</td><td>18</td><td>₹45.00</td>
+            <td>2025-12-31</td><td>Cipla</td>
+            <td><span class="badge badge-low">Low Stock</span></td>
+          </tr>
+          <tr>
+            <td><strong>Vitamin D3 60K IU</strong></td>
+            <td>Supplement</td><td>350</td><td>₹28.00</td>
+            <td>2026-07-31</td><td>Mankind</td>
+            <td><span class="badge badge-ok">In Stock</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:1rem;display:flex;gap:1rem;flex-wrap:wrap;align-items:center;">
+      <span class="badge badge-ok">● In Stock (≥50 units)</span>
+      <span class="badge badge-low">● Low Stock (&lt;50 units)</span>
+      <span style="margin-left:auto;color:var(--text-muted);font-size:0.85rem;">Total: 12 medicines listed</span>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================ -->
+<!-- PAGE 9: STAFF LOGIN -->
+<!-- ================================================ -->
+<div id="page-login" class="page">
+  <div class="login-wrapper">
+    <div class="login-card">
+      <div class="login-logo">
+        <div class="logo-icon">🏥</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:var(--primary);">MediCare+</div>
+        <div style="color:var(--text-muted);font-size:0.85rem;margin-top:4px;">Staff Portal Login</div>
+      </div>
+
+      <form onsubmit="validateLogin(event)">
+        <div class="form-group">
+          <label>Email Address <span style="color:var(--danger)">*</span></label>
+          <input id="login-email" class="form-control" type="email" placeholder="staff@hospital.com"/>
+          <div class="error-msg" id="login-email-err">Please enter a valid email address.</div>
+        </div>
+        <div class="form-group">
+          <label>Password <span style="color:var(--danger)">*</span></label>
+          <div style="position:relative;">
+            <input id="login-pass" class="form-control" type="password" placeholder="Enter password" style="padding-right:44px;"/>
+            <button type="button" id="toggle-pass" onclick="togglePass()" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;font-size:1.1rem;">👁</button>
+          </div>
+          <div class="error-msg" id="login-pass-err">Password must be at least 6 characters.</div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.2rem;">
+          <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:0.88rem;">
+            <input type="checkbox" style="accent-color:var(--accent);"/> Remember me
+          </label>
+          <a href="#" style="font-size:0.85rem;color:var(--accent);text-decoration:none;">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;border-radius:10px;justify-content:center;font-size:1rem;">🔐 Sign In</button>
+
+        <div id="login-success" class="success-msg" style="display:none;">✅ Login successful! Welcome back, Admin. Redirecting to dashboard...</div>
+        <div id="login-error" style="background:#fdf2f2;border:1px solid var(--danger);color:var(--danger);padding:12px 16px;border-radius:10px;margin-top:1rem;font-size:0.88rem;display:none;">
+          ❌ Invalid credentials. Use: admin@hospital.com / admin123
+        </div>
+      </form>
+
+      <div style="text-align:center;margin-top:1.5rem;font-size:0.85rem;color:var(--text-muted);">
+        🔒 Secured with SSL encryption<br/>
+        <span style="font-size:0.78rem;margin-top:4px;display:block;">Demo: admin@hospital.com | admin123</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================ -->
+<!-- PAGE 10: PATIENT FEEDBACK -->
+<!-- ================================================ -->
+<div id="page-feedback" class="page">
+  <div class="page-header">
+    <h1>⭐ Patient Feedback</h1>
+    <p>Your opinion helps us improve our services</p>
+  </div>
+  <div class="section">
+    <div class="form-wrapper">
+      <div class="form-title">Share Your Experience</div>
+      <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:1.5rem;">We value your feedback and continuously strive to improve our services.</p>
+
+      <form onsubmit="validateFeedback(event)">
+        <div class="form-group" style="text-align:center;">
+          <label style="display:block;text-align:left;margin-bottom:12px;">Overall Rating <span style="color:var(--danger)">*</span></label>
+          <div class="star-rating" style="justify-content:center;">
+            <input type="radio" id="s5" name="rating" value="5"/><label for="s5" title="Excellent">★</label>
+            <input type="radio" id="s4" name="rating" value="4"/><label for="s4" title="Good">★</label>
+            <input type="radio" id="s3" name="rating" value="3"/><label for="s3" title="Average">★</label>
+            <input type="radio" id="s2" name="rating" value="2"/><label for="s2" title="Poor">★</label>
+            <input type="radio" id="s1" name="rating" value="1"/><label for="s1" title="Very Poor">★</label>
+          </div>
+          <div style="color:var(--text-muted);font-size:0.82rem;margin-top:8px;">1 = Very Poor &nbsp;|&nbsp; 5 = Excellent</div>
+          <div class="error-msg" id="rating-err" style="text-align:left;">Please select a rating before submitting.</div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name <span style="color:var(--danger)">*</span></label>
+            <input id="fb-name" class="form-control" placeholder="Full name" type="text"/>
+            <div class="error-msg" id="fb-name-err"></div>
+          </div>
+          <div class="form-group">
+            <label>Email <span style="color:var(--danger)">*</span></label>
+            <input id="fb-email" class="form-control" placeholder="your@email.com" type="email"/>
+            <div class="error-msg" id="fb-email-err"></div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Department Visited <span style="color:var(--danger)">*</span></label>
+          <select id="fb-dept" class="form-control">
+            <option value="">-- Select Department --</option>
+            <option>Cardiology</option><option>Neurology</option><option>Orthopedics</option>
+            <option>Pediatrics</option><option>Dermatology</option><option>Oncology</option>
+            <option>Psychiatry</option><option>Gynecology</option><option>Ophthalmology</option>
+            <option>General Medicine</option><option>Emergency</option><option>Pharmacy</option>
+          </select>
+          <div class="error-msg" id="fb-dept-err"></div>
+        </div>
+
+        <div class="form-group">
+          <label>How would you rate specific aspects? (Optional)</label>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px;">
+            <div>
+              <label style="font-size:0.82rem;color:var(--text-muted);">Doctor's Care</label>
+              <select class="form-control" style="margin-top:4px;">
+                <option value="">Rate</option><option>⭐⭐⭐⭐⭐ Excellent</option><option>⭐⭐⭐⭐ Good</option><option>⭐⭐⭐ Average</option><option>⭐⭐ Poor</option><option>⭐ Very Poor</option>
+              </select>
+            </div>
+            <div>
+              <label style="font-size:0.82rem;color:var(--text-muted);">Nursing Staff</label>
+              <select class="form-control" style="margin-top:4px;">
+                <option value="">Rate</option><option>⭐⭐⭐⭐⭐ Excellent</option><option>⭐⭐⭐⭐ Good</option><option>⭐⭐⭐ Average</option><option>⭐⭐ Poor</option><option>⭐ Very Poor</option>
+              </select>
+            </div>
+            <div>
+              <label style="font-size:0.82rem;color:var(--text-muted);">Cleanliness</label>
+              <select class="form-control" style="margin-top:4px;">
+                <option value="">Rate</option><option>⭐⭐⭐⭐⭐ Excellent</option><option>⭐⭐⭐⭐ Good</option><option>⭐⭐⭐ Average</option><option>⭐⭐ Poor</option><option>⭐ Very Poor</option>
+              </select>
+            </div>
+            <div>
+              <label style="font-size:0.82rem;color:var(--text-muted);">Wait Time</label>
+              <select class="form-control" style="margin-top:4px;">
+                <option value="">Rate</option><option>⭐⭐⭐⭐⭐ Excellent</option><option>⭐⭐⭐⭐ Good</option><option>⭐⭐⭐ Average</option><option>⭐⭐ Poor</option><option>⭐ Very Poor</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Comments / Suggestions <span style="color:var(--danger)">*</span></label>
+          <textarea id="fb-comments" class="form-control" rows="4" placeholder="Tell us about your experience — what we did well or can improve..."></textarea>
+          <div class="error-msg" id="fb-comments-err"></div>
+        </div>
+
+        <div class="form-group">
+          <label>Would you recommend us?</label>
+          <div style="display:flex;gap:1.5rem;margin-top:8px;">
+            <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input type="radio" name="recommend" value="yes" style="accent-color:var(--accent);"/> 👍 Yes, definitely</label>
+            <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input type="radio" name="recommend" value="maybe" style="accent-color:var(--accent);"/> 🤷 Maybe</label>
+            <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input type="radio" name="recommend" value="no" style="accent-color:var(--accent);"/> 👎 No</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;border-radius:10px;justify-content:center;font-size:1rem;">⭐ Submit Feedback</button>
+        <div class="success-msg" id="fb-success">
+          <div id="fb-success-msg">Thank you for your feedback!</div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+</div><!-- end page-content -->
+
+<script src="js/app.js"></script>
+<script>
+// Extra inventory search (not in app.js)
+function filterInventory(query) {
+  query = query.toLowerCase();
+  document.querySelectorAll('#medicine-tbody tr').forEach(row => {
+    row.style.display = row.textContent.toLowerCase().includes(query) ? '' : 'none';
+  });
+}
+function filterInventoryByStatus(status) {
+  document.querySelectorAll('#medicine-tbody tr').forEach(row => {
+    if (!status) { row.style.display = ''; return; }
+    const badge = row.querySelector('.badge');
+    row.style.display = badge && badge.classList.contains('badge-' + status) ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>
